@@ -1,6 +1,6 @@
 # 목표와 계획
 
-이 저장소의 목표·범위·완료 기준과 큰 단계를 적는다. 실행할 개별 작업과 차례는 이 저장소의 GitHub Issues에, 지금 상태는 [state.md](state.md)에 기록하고, 완료·취소 이력은 `python3 scripts/tasks.py show --closed`로 본다.
+이 저장소의 목표·범위·완료 기준과 큰 단계를 적는다. 실행할 개별 작업과 차례는 이 저장소의 GitHub Issues에 기록한다. 지금 상태는 [state.md](state.md)에 기록한다. 완료·취소 이력은 `python3 scripts/tasks.py show --closed`로 본다.
 
 ## 배경
 
@@ -16,11 +16,11 @@ Claude Code와 Codex는 플러그인을 받는 마켓플레이스 형식이 다�
 ## 범위
 
 - 다룰 것: `plugins/` 아래 플러그인, 두 마켓플레이스 파일, 플러그인별 설치·사용 안내
-- 다루지 않을 것: 개인용 플러그인과 공통 스킬 원본(다른 저장소에서 관리한다)
+- 다루지 않을 것: 개인용 플러그인과 공통 스킬 원본. 이 둘은 다른 저장소에서 관리한다.
 
 ## 단계
 
 | 단계 | 결과물 | 완료 기준 |
 |---|---|---|
-| `codyssey-final-check` 저장소 점검 | `all`, `G1`~`G7` 입력 | 플러그인 README '사용법' 표에서 '사용 가능' |
-| `codyssey-final-check` 서비스 검증 | `서비스 검증` 입력 | 플러그인 README '사용법' 표에서 '사용 가능' |
+| `codyssey-final-check` 저장소 점검 | `all`, `G1`–`G7` 입력 | 플러그인 README '사용법' 표에 '사용 가능'으로 적혀 있다 |
+| `codyssey-final-check` 서비스 검증 | `서비스 검증` 입력 | 플러그인 README '사용법' 표에 '사용 가능'으로 적혀 있다 |

@@ -1,6 +1,6 @@
 # agent-plugins
 
-Claude Code와 Codex 사용자가 마켓플레이스(`plugins`) 하나로 받아 쓰는 공개 플러그인 저장소.
+Claude Code와 Codex 사용자가 마켓플레이스(`plugins`) 하나로 받아 쓰는 공개 플러그인 저장소다.
 
 지금 상태는 [docs/common/state.md](docs/common/state.md)에 있다. 할 일은 이 저장소의 GitHub Issues에 있다.
 
@@ -37,7 +37,7 @@ claude plugin install codyssey-final-check@plugins
 ## 사용법
 
 1. 점검할 프로젝트 저장소에서 전체 점검(`/codyssey-final-check:evaluate all`) 또는 일부 요건(`/codyssey-final-check:evaluate G3`)을 실행한다(Codex는 `$evaluate all`, `$evaluate G3`).
-2. 터미널에 필수요건(G1~G7) 항목별 표와 6개 영역 100점 채점 결과가 출력되고, 같은 내용이 대상 프로젝트의 `docs/evaluate-result/<YYYYMMDD-HHMMSS>.md`에 저장된다(자동 커밋하지 않음).
+2. 터미널에 필수요건(G1–G7) 항목별 표와 6개 영역 100점 채점 결과가 출력되고, 같은 내용이 대상 프로젝트의 `docs/evaluate-result/<YYYYMMDD-HHMMSS>.md`에 저장된다. 저장한 결과 파일은 자동으로 커밋하지 않는다.
 3. 결과 파일의 미충족 항목을 보완한 뒤 다시 실행해 확인한다. `서비스 검증`을 포함한 입력별 동작과 제약은 [`codyssey-final-check` 사용법](plugins/codyssey-final-check/README.md#사용법)에 있다.
 
 ## 확인 방법
@@ -51,7 +51,7 @@ claude plugin install codyssey-final-check@plugins
 - [목표와 계획](docs/common/plan.md): 해결할 문제, 목표, 범위, 단계
 - [docs](docs/README.md): `docs/` 폴더의 용도
 - [작업 지침](AGENTS.md): 에이전트가 따르는 저장소 규칙
-- [흐름 보고](docs/reports/): `docs/reports/<모드>/<기간>/report.md` (최근: [2026-11-18 일간](docs/reports/daily/2026-11-18/report.md)). 과거 보고는 지금의 `docs/common/state.md`와 다를 수 있다
+- [흐름 보고](docs/reports/): `docs/reports/<모드>/<기간>/report.md` (최근: [2026-11-18 일간](docs/reports/daily/2026-11-18/report.md)). 과거 보고는 지금의 `docs/common/state.md`와 다를 수 있다.
 
 ## 라이선스
 
