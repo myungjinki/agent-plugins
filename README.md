@@ -46,12 +46,7 @@ claude plugin install codyssey-final-check@plugins
 
 ## 문서
 
-`docs/`에는 README가 길어져서 나눈 문서와 이 저장소의 목표·계획을 둡니다.
-
-- [목표와 계획](docs/common/plan.md): 해결할 문제, 목표, 범위, 단계
-- [docs](docs/README.md): `docs/` 폴더의 용도
-- [작업 지침](AGENTS.md): 에이전트가 따르는 저장소 규칙
-- [흐름 보고](docs/reports/): `docs/reports/<모드>/<기간>/report.md` (최근: [2026-11-18 일간](docs/reports/daily/2026-11-18/report.md)). 과거 보고는 지금의 `docs/common/state.md`와 다를 수 있다.
+`docs/`에 둔 문서 목록은 [docs/README.md](docs/README.md)에 있어요. 에이전트가 따르는 저장소 규칙은 [AGENTS.md](AGENTS.md)에 있습니다.
 
 ## 라이선스
 
