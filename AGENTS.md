@@ -5,7 +5,7 @@
 ## 키·토큰
 
 - 공개 저장소다. 키·토큰·인증 파일과 개인정보를 출력하거나 커밋하지 않는다.
-- 인증 값을 다루기 전에 `python3 scripts/tasks.py rules 11-auth-values`를 읽고 따른다.
+- 인증 값을 다루기 전에 `python3 scripts/tasks.py rules 3-01-auth-values`를 읽고 따른다.
 
 ## 공통 규칙
 
