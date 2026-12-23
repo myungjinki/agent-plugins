@@ -7,4 +7,6 @@
 <!-- folder_readme:시작 -->
 | 파일 | 검증하는 대상 | 테스트 수 |
 |---|---|---|
+| `test_marketplaces.py` | 두 마켓플레이스가 실제 플러그인 폴더를 모두 등록했는지 확인한다. | 1 |
+| `test_plugin_manifests.py` | 플러그인마다 Claude와 Codex 매니페스트의 이름과 버전이 같은지 확인한다. | 1 |
 <!-- folder_readme:끝 -->

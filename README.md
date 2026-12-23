@@ -22,7 +22,7 @@ git clone https://github.com/myungjinki/agent-plugins.git
 cd agent-plugins
 ```
 
-2. Claude Code에 마켓플레이스를 등록하고 플러그인을 설치합니다. Codex 설치와 제거 명령은 [`codyssey-final-check` 설치·제거](plugins/codyssey-final-check/README.md#설치)에 있어요.
+2. Claude Code에 마켓플레이스를 등록하고 플러그인을 설치합니다. Codex 명령은 `codyssey-final-check` 문서의 [설치](plugins/codyssey-final-check/README.md#설치)와 [제거](plugins/codyssey-final-check/README.md#제거)에서 볼 수 있어요.
 
 ```bash
 claude plugin marketplace add .
