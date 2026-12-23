@@ -15,12 +15,7 @@
 
 - 플러그인·마켓플레이스를 고친 뒤 `claude plugin validate .`를 실행한다. 오류 없이 끝나야 한다.
 - 플러그인을 고쳤으면 해당 플러그인의 `.claude-plugin/plugin.json`과 `.codex-plugin/plugin.json`의 `version`이 같고, `.claude-plugin/marketplace.json`·`.agents/plugins/marketplace.json`·`README.md`의 플러그인 목록이 일치하는지 대조한다.
-
-## 함정
-
-- Claude 마켓플레이스(`.claude-plugin/marketplace.json`)와 Codex 마켓플레이스(`.agents/plugins/marketplace.json`)는 경로와 스키마가 다르다. 플러그인을 더하거나 고칠 때 한쪽만 수정하지 않는다.
-- 플러그인 폴더(`plugins/<플러그인>/`)마다 `.claude-plugin/plugin.json`과 `.codex-plugin/plugin.json`이 따로 있다. 둘 중 하나만 버전을 올리면 도구별 버전이 어긋난다.
-- 플러그인을 고칠 때는 그 폴더의 `AGENTS.md`도 함께 따른다.
+- 플러그인이나 마켓플레이스 또는 테스트를 고치면 저장소 루트에서 `find tests -name 'test_*.py' -print0 | xargs -0 -P 2 -n 1 python3`으로 테스트를 실행한다. 모든 테스트가 통과해야 한다.
 
 ## 정해 둔 것
 
@@ -30,4 +25,5 @@
 
 - `docs/common/state.md` '지금'에는 현재 달성 수준과 진행 단계를 적는다.
 - 구현 규칙: 플러그인을 더하면 두 마켓플레이스와 `README.md` 목록에 함께 적고, 플러그인을 고치면 두 `plugin.json`의 `version`을 같은 값으로 올린다.
+- 플러그인을 고칠 때는 그 폴더의 `AGENTS.md`도 함께 따른다.
 - 스스로 정하는 일: 기존 플러그인의 버그·문서 수정, 이 저장소 문서·할 일 갱신과 커밋. 사용자에게 확인받는 일: 플러그인·마켓플레이스 이름 바꾸기, 플러그인 지우기, 라이선스 정하기.
